@@ -1667,4 +1667,11 @@ b.方法，你在一个基本框架下抓住了品种特性进行改良，抓得
 利润是市场对人性自我认知与克制程度的馈赠，稳定与不稳定，不是人说了算，所谓“稳定盈利”就是忽悠而已。人需要稳住的，应该是自己的那颗躁动不安的心。
 ```
 
+# wait for the one right in your sweet spot
+
+```
+The lesson for investors, Buffett says, is that you don’t have to swing at every pitch.
+
+“The trick in investing is just to sit there and watch pitch after pitch go by and wait for the one right in your sweet spot. And if people are yelling, ‘Swing, you bum!,’ ignore them.”
+```
 
